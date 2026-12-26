@@ -1,0 +1,5 @@
+tk_bridge.dll
+*.lib
+*.pdb
+*.zip
+SHA256SUMS.txt
